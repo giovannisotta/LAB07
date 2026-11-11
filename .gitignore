@@ -1,0 +1,15 @@
+# Gerados pelo Quartus
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+*.qws
+*.rpt
+
+# Waveform e backups
+*.vwf
+*.bak
+
+# Declaracao de componente gerada pelo wizard
+*.cmp
